@@ -1,0 +1,21 @@
+{
+  "name": "MicroFinance Pro",
+  "short_name": "MicroFinPro",
+  "description": "Offline-First NGO Microfinance Field Officer Management System",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#0f2744",
+  "theme_color": "#0f2744",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
