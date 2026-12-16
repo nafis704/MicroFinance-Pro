@@ -74,8 +74,4 @@ MicroFinance Pro is a centralized, offline-first Progressive Web Application (PW
 
 ---
 
-## Team Information (CSE 315 — Group 08)
 
-- **Member 1:** [Your Name] — [Student ID]
-- **Member 2:** [Teammate Name] — [Student ID]
-- **Member 3:** [Teammate Name] — [Student ID]
