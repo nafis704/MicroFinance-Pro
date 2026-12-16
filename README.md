@@ -63,15 +63,3 @@ MicroFinance Pro is a centralized, offline-first Progressive Web Application (PW
 - **Preventive:** Implemented PDO prepared statements, CSRF tokens, `sync_logs` audit trails, `ON DELETE RESTRICT` financial foreign keys, soft-deletion for borrowers with financial history, and safe Service Worker caching (never caching `/api/` or authenticated pages).
 
 ---
-
-## Free Online Deployment (InfinityFree)
-
-1. Create a free account on **InfinityFree** and set up a MySQL database in the Control Panel.
-2. Import `database/database.sql` into phpMyAdmin.
-3. Update `config/database.php` (or set environment variables) with your InfinityFree MySQL host, database name, username, and password.
-4. Upload all project files via FTP (`htdocs/`).
-5. Enable free SSL/HTTPS in InfinityFree so Service Workers and PWA installation work in production.
-
----
-
-
